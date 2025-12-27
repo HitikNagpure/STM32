@@ -1,0 +1,30 @@
+OpenOCD Debugger and Semi-hosting
+
+======================================
+Set the linker arguments 
+-specs=rdimon.specs -lc -lrdimon
+
+Add semi-hosting run command
+monitor arm semihosting enable 
+
+Add the below function call to main.c 
+
+initialise_monitor_handles();
+
+=====================XXXXXXXXXXXXXXX=======================================
+
+
+
+FLOW OF EXECUTION:
+ 
+STEP 1 : CREATE AN EMPTY PROJECT AND BUILD IT.
+
+STEP 2 : R-Click on project Debug Config., Click on Stm32 MCU debugging and Add new launch config. -> Debugger section -> set Debug prob to Open OCD -> Than go to StartUp section scroll to "Run command" paste "monitor arm semihosting enable " click apply and than close.
+
+STEP 3 : R-Click on project -> "Properties" -> C/C++ build -> Settings -> MCU GCC linker -> Miscellaneous-> Other flags -> Add flag -> PASTE "-specs=rdimon.specs -lc -lrdimon" -> OK and than apply -> Apply and close.
+
+STEP 4 : Project folder -> Src -> main.c -> paste "initialise_monitor_handles();" before printing anything and than add its prototype "extern void initialise_monitor_handles(void);" after initialising libs.
+
+STEP 5 : Project folder -> src -> sycalls.c -> Rightclick -> properties -> C/c++ build -> check box "Exclude resource from build" -> Apply -> apply and close
+
+STEP 6 : Build the project -> COnnect the board -> debug -> STM32 MCU C/C++ app. -> Switch (if alert window popup)

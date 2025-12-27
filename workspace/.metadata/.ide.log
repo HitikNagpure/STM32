@@ -1,0 +1,19 @@
+2025-12-27 12:20:38,306 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+2025-12-27 12:20:38,398 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] SLF4J: Defaulting to no-operation (NOP) logger implementation
+2025-12-27 12:20:38,398 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+2025-12-27 12:20:39,332 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] Dec 27, 2025 12:20:39 PM org.apache.jasper.servlet.TldScanner scanJars
+2025-12-27 12:20:39,336 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] INFO: At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+2025-12-27 12:20:39,336 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2025-12-27 12:20:39,923 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] Dec 27, 2025 12:20:39 PM org.apache.jasper.servlet.TldScanner scanJars
+2025-12-27 12:20:39,924 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] INFO: At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+2025-12-27 12:20:39,924 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2025-12-27 14:53:29,784 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] ***WARNING: Display must be created on main thread due to Cocoa restrictions. Use vmarg -XstartOnFirstThread
+2025-12-27 14:53:29,811 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] ***WARNING: Display must be created on main thread due to Cocoa restrictions. Use vmarg -XstartOnFirstThread
+2025-12-27 14:53:29,824 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] ***WARNING: Display must be created on main thread due to Cocoa restrictions. Use vmarg -XstartOnFirstThread
+2025-12-27 14:53:30,349 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2025-12-27 15:33:09,130 [INFO] Activator:176 - 
+
+
+2025-12-27 15:33:09,132 [INFO] Activator:177 - !SESSION log4j initialized
+2025-12-27 15:33:17,281 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 
+2025-12-27 15:35:44,605 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 

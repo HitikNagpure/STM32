@@ -1,0 +1,129 @@
+15:40:29 **** Build of configuration Debug for project 002 Sample app ****
+make -j7 all 
+arm-none-eabi-gcc -mcpu=cortex-m0 -g3 -DDEBUG -c -x assembler-with-cpp -MMD -MP -MF"Startup/startup_stm32f030r8tx.d" -MT"Startup/startup_stm32f030r8tx.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Startup/startup_stm32f030r8tx.o" "../Startup/startup_stm32f030r8tx.s"
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m0 -std=gnu11 -g3 -DDEBUG -DSTM32F030R8Tx -DSTM32 -DSTM32F0 -DSTM32F0308_DISCO -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/main.o"
+arm-none-eabi-gcc "../Src/syscalls.c" -mcpu=cortex-m0 -std=gnu11 -g3 -DDEBUG -DSTM32F030R8Tx -DSTM32 -DSTM32F0 -DSTM32F0308_DISCO -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/syscalls.d" -MT"Src/syscalls.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/syscalls.o"
+arm-none-eabi-gcc "../Src/sysmem.c" -mcpu=cortex-m0 -std=gnu11 -g3 -DDEBUG -DSTM32F030R8Tx -DSTM32 -DSTM32F0 -DSTM32F0308_DISCO -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/sysmem.d" -MT"Src/sysmem.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/sysmem.o"
+arm-none-eabi-gcc -o "002 Sample app.elf" @"objects.list"   -mcpu=cortex-m0 -T"/Users/hritiknagpure/Desktop/STM Course/workspace/002 Sample app/STM32F030R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="002 Sample app.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: 002 Sample app.elf
+ 
+arm-none-eabi-size  002\ Sample\ app.elf 
+arm-none-eabi-objdump -h -S 002\ Sample\ app.elf  > "002 Sample app.list"
+   text	   data	    bss	    dec	    hex	filename
+    460	      0	   1568	   2028	    7ec	002 Sample app.elf
+Finished building: default.size.stdout
+ 
+Finished building: 002 Sample app.list
+ 
+15:45:31 **** Clean-only build of configuration Debug for project 002 Sample app ****
+make -j7 clean 
+rm -rf ./Startup/startup_stm32f030r8tx.d ./Startup/startup_stm32f030r8tx.o
+rm -rf ./Src/main.cyclo ./Src/main.d ./Src/main.o ./Src/main.su ./Src/syscalls.cyclo ./Src/syscalls.d ./Src/syscalls.o ./Src/syscalls.su ./Src/sysmem.cyclo ./Src/sysmem.d ./Src/sysmem.o ./Src/sysmem.su
+rm -rf 002\ Sample\ app.elf 002\ Sample\ app.list 002\ Sample\ app.map 002\\ Sample\\ app.elf default.size.stdout
+ 
+15:45:32 **** Incremental Build of configuration Debug for project 002 Sample app ****
+make -j7 all 
+arm-none-eabi-gcc -mcpu=cortex-m0 -g3 -DDEBUG -c -x assembler-with-cpp -MMD -MP -MF"Startup/startup_stm32f030r8tx.d" -MT"Startup/startup_stm32f030r8tx.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Startup/startup_stm32f030r8tx.o" "../Startup/startup_stm32f030r8tx.s"
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m0 -std=gnu11 -g3 -DDEBUG -DSTM32F030R8Tx -DSTM32 -DSTM32F0 -DSTM32F0308_DISCO -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/main.o"
+arm-none-eabi-gcc "../Src/sysmem.c" -mcpu=cortex-m0 -std=gnu11 -g3 -DDEBUG -DSTM32F030R8Tx -DSTM32 -DSTM32F0 -DSTM32F0308_DISCO -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/sysmem.d" -MT"Src/sysmem.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/sysmem.o"
+arm-none-eabi-gcc -o "002 Sample app.elf" @"objects.list"   -mcpu=cortex-m0 -T"/Users/hritiknagpure/Desktop/STM Course/workspace/002 Sample app/STM32F030R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="002 Sample app.map" -Wl,--gc-sections -static -specs=rdimon.specs -lc -lrdimon --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: 002 Sample app.elf
+ 
+arm-none-eabi-size  002\ Sample\ app.elf 
+arm-none-eabi-objdump -h -S 002\ Sample\ app.elf  > "002 Sample app.list"
+   text	   data	    bss	    dec	    hex	filename
+    460	      0	   1568	   2028	    7ec	002 Sample app.elf
+Finished building: default.size.stdout
+ 
+Finished building: 002 Sample app.list
+ 
+15:46:39 **** Incremental Build of configuration Debug for project 002 Sample app ****
+make -j7 all 
+arm-none-eabi-size  002\ Sample\ app.elf 
+   text	   data	    bss	    dec	    hex	filename
+    460	      0	   1568	   2028	    7ec	002 Sample app.elf
+Finished building: default.size.stdout
+ 
+15:48:11 **** Incremental Build of configuration Debug for project 002 Sample app ****
+make -j7 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m0 -std=gnu11 -g3 -DDEBUG -DSTM32F030R8Tx -DSTM32 -DSTM32F0 -DSTM32F0308_DISCO -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/main.o"
+arm-none-eabi-gcc -o "002 Sample app.elf" @"objects.list"   -mcpu=cortex-m0 -T"/Users/hritiknagpure/Desktop/STM Course/workspace/002 Sample app/STM32F030R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="002 Sample app.map" -Wl,--gc-sections -static -specs=rdimon.specs -lc -lrdimon --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: 002 Sample app.elf
+ 
+arm-none-eabi-size  002\ Sample\ app.elf 
+arm-none-eabi-objdump -h -S 002\ Sample\ app.elf  > "002 Sample app.list"
+   text	   data	    bss	    dec	    hex	filename
+   8052	    172	   2076	  10300	   283c	002 Sample app.elf
+Finished building: default.size.stdout
+ 
+Finished building: 002 Sample app.list
+ 
+18:10:42 **** Incremental Build of configuration Debug for project 002 Sample app ****
+make -j7 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m0 -std=gnu11 -g3 -DDEBUG -DSTM32F030R8Tx -DSTM32 -DSTM32F0 -DSTM32F0308_DISCO -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/main.o"
+../Src/main.c: In function 'main':
+../Src/main.c:121:5: error: 'i' undeclared (first use in this function)
+  121 |     i
+      |     ^
+../Src/main.c:121:5: note: each undeclared identifier is reported only once for each function it appears in
+../Src/main.c:121:6: error: expected ';' before 'return'
+  121 |     i
+      |      ^
+      |      ;
+  122 | 
+  123 |     return 0;
+      |     ~~~~~~
+make: *** [Src/subdir.mk:22: Src/main.o] Error 1
+"make -j7 all" terminated with exit code 2. Build might be incomplete.
+18:12:01 **** Incremental Build of configuration Debug for project 002 Sample app ****
+make -j7 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m0 -std=gnu11 -g3 -DDEBUG -DSTM32F030R8Tx -DSTM32 -DSTM32F0 -DSTM32F0308_DISCO -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/main.o"
+../Src/main.c: In function 'main':
+../Src/main.c:121:5: error: 'i' undeclared (first use in this function)
+  121 |     i
+      |     ^
+../Src/main.c:121:5: note: each undeclared identifier is reported only once for each function it appears in
+../Src/main.c:121:6: error: expected ';' before 'return'
+  121 |     i
+      |      ^
+      |      ;
+  122 | 
+  123 |     return 0;
+      |     ~~~~~~
+make: *** [Src/subdir.mk:22: Src/main.o] Error 1
+"make -j7 all" terminated with exit code 2. Build might be incomplete.
+18:12:16 **** Incremental Build of configuration Debug for project 002 Sample app ****
+make -j7 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m0 -std=gnu11 -g3 -DDEBUG -DSTM32F030R8Tx -DSTM32 -DSTM32F0 -DSTM32F0308_DISCO -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/main.o"
+arm-none-eabi-gcc -o "002 Sample app.elf" @"objects.list"   -mcpu=cortex-m0 -T"/Users/hritiknagpure/Desktop/STM Course/workspace/002 Sample app/STM32F030R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="002 Sample app.map" -Wl,--gc-sections -static -specs=rdimon.specs -lc -lrdimon --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: 002 Sample app.elf
+ 
+arm-none-eabi-size  002\ Sample\ app.elf 
+arm-none-eabi-objdump -h -S 002\ Sample\ app.elf  > "002 Sample app.list"
+   text	   data	    bss	    dec	    hex	filename
+   8052	    172	   2076	  10300	   283c	002 Sample app.elf
+Finished building: default.size.stdout
+ 
+Finished building: 002 Sample app.list
+ 
+18:12:16 **** Incremental Build of configuration Debug for project 002 Sample app ****
+make -j7 all 
+arm-none-eabi-size  002\ Sample\ app.elf 
+   text	   data	    bss	    dec	    hex	filename
+   8052	    172	   2076	  10300	   283c	002 Sample app.elf
+Finished building: default.size.stdout
+ 
+18:15:45 **** Incremental Build of configuration Debug for project 002 Sample app ****
+make -j7 all 
+arm-none-eabi-size  002\ Sample\ app.elf 
+   text	   data	    bss	    dec	    hex	filename
+   8052	    172	   2076	  10300	   283c	002 Sample app.elf
+Finished building: default.size.stdout
+ 
+18:16:51 **** Incremental Build of configuration Debug for project 002 Sample app ****
+make -j7 all 
+arm-none-eabi-size  002\ Sample\ app.elf 
+   text	   data	    bss	    dec	    hex	filename
+   8052	    172	   2076	  10300	   283c	002 Sample app.elf
+Finished building: default.size.stdout
+ 

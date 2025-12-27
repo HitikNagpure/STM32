@@ -1,0 +1,10 @@
+18:16:51 **** Incremental Build of configuration Debug for project 002 Sample app ****
+make -j7 all 
+arm-none-eabi-size  002\ Sample\ app.elf 
+   text	   data	    bss	    dec	    hex	filename
+   8052	    172	   2076	  10300	   283c	002 Sample app.elf
+Finished building: default.size.stdout
+ 
+
+18:16:51 Build Finished. 0 errors, 0 warnings. (took 127ms)
+
